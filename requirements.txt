@@ -1,0 +1,6 @@
+crewai[litellm]
+json5
+streamlit
+python-dotenv
+reportlab
+markdown

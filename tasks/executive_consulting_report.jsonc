@@ -1,0 +1,12 @@
+// JSONC: comments allowed. Edit and restart the run.
+{
+  "agent": "presentation_consultant",
+  "description": "Produce the executive consulting report for this client.\nClient: {client_name} | Industry: {industry} | Size: {company_size} | Geography: {geography} | Domain: {domain}\nSituation: {situation}\nProblem: {problem}\nObjectives: {objectives}\nBudget: {budget} | Timeline: {timeline}\nConsulting areas: {areas}\nExtra instructions: {instructions}",
+  "expected_output": "Markdown with headings for: Executive summary; business problem; market assessment; strategic recommendations; financial business case; implementation roadmap; KPIs; risks and mitigation; final recommendations",
+  "context": [
+    "business_diagnostic",
+    "market_assessment",
+    "strategic_options",
+    "financial_business_case"
+  ]
+}

@@ -1,0 +1,9 @@
+// JSONC: comments allowed. Edit and restart the run.
+{
+  "agent": "market_researcher",
+  "description": "Produce the market assessment for this client.\nClient: {client_name} | Industry: {industry} | Size: {company_size} | Geography: {geography} | Domain: {domain}\nSituation: {situation}\nProblem: {problem}\nObjectives: {objectives}\nBudget: {budget} | Timeline: {timeline}\nConsulting areas: {areas}\nExtra instructions: {instructions}",
+  "expected_output": "Markdown with headings for: Industry overview; market opportunities; competitor assessment; customer trends; threats and risks; recommendations",
+  "context": [
+    "business_diagnostic"
+  ]
+}

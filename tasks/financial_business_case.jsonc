@@ -1,0 +1,11 @@
+// JSONC: comments allowed. Edit and restart the run.
+{
+  "agent": "financial_analyst",
+  "description": "Produce the financial business case for this client.\nClient: {client_name} | Industry: {industry} | Size: {company_size} | Geography: {geography} | Domain: {domain}\nSituation: {situation}\nProblem: {problem}\nObjectives: {objectives}\nBudget: {budget} | Timeline: {timeline}\nConsulting areas: {areas}\nExtra instructions: {instructions}",
+  "expected_output": "Markdown with headings for: Cost analysis; benefit analysis; ROI = (benefit - cost) / cost; payback period; assumptions; financial risks; best, base and worst scenarios",
+  "context": [
+    "business_diagnostic",
+    "market_assessment",
+    "strategic_options"
+  ]
+}

@@ -1,0 +1,27 @@
+// JSONC: comments allowed. Edit and restart the run.
+{
+  "name": "AI Management Consulting Firm",
+  "agents": [
+    "business_analyst",
+    "market_researcher",
+    "strategy_consultant",
+    "financial_analyst",
+    "presentation_consultant"
+  ],
+  "tasks": [
+    "business_diagnostic",
+    "market_assessment",
+    "strategic_options",
+    "financial_business_case",
+    "executive_consulting_report"
+  ],
+  "process": "sequential",
+  "verbose": false,
+  "memory": false,
+  "llm": {
+    "model": "openrouter/meta-llama/llama-3.3-70b-instruct:free",
+    "temperature": 0.3,
+    "max_tokens": 3000
+  },
+  "max_rpm": 8
+}

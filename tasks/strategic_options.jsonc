@@ -1,0 +1,10 @@
+// JSONC: comments allowed. Edit and restart the run.
+{
+  "agent": "strategy_consultant",
+  "description": "Produce the strategic options for this client.\nClient: {client_name} | Industry: {industry} | Size: {company_size} | Geography: {geography} | Domain: {domain}\nSituation: {situation}\nProblem: {problem}\nObjectives: {objectives}\nBudget: {budget} | Timeline: {timeline}\nConsulting areas: {areas}\nExtra instructions: {instructions}",
+  "expected_output": "Markdown with headings for: Three strategic approaches; benefits and disadvantages; feasibility; risks; recommended strategy; implementation priorities and dependencies",
+  "context": [
+    "business_diagnostic",
+    "market_assessment"
+  ]
+}

@@ -1,0 +1,7 @@
+// JSONC: comments allowed. Edit and restart the run.
+{
+  "agent": "business_analyst",
+  "description": "Produce the business diagnostic for this client.\nClient: {client_name} | Industry: {industry} | Size: {company_size} | Geography: {geography} | Domain: {domain}\nSituation: {situation}\nProblem: {problem}\nObjectives: {objectives}\nBudget: {budget} | Timeline: {timeline}\nConsulting areas: {areas}\nExtra instructions: {instructions}",
+  "expected_output": "Markdown with headings for: Business problem statement; objectives; current-state analysis; root causes; stakeholders; opportunities; success criteria; constraints; information gaps",
+  "context": []
+}
